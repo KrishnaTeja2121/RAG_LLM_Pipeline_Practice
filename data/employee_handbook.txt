@@ -1,0 +1,21 @@
+Employee Leave Policy
+
+Full-time employees receive 18 paid leave days per calendar year.
+Employees must apply for planned leave at least 5 working days in advance.
+Sick leave can be applied retroactively with manager approval.
+
+IT Onboarding
+
+New employees receive a company laptop on their first day.
+They must set up email, Slack, VPN, and multi-factor authentication.
+For IT issues, employees should contact it-support@company.com.
+
+Payroll
+
+Salaries are processed on the last working day of every month.
+Employees can view payslips through the internal HR portal.
+
+Benefits
+
+Employees are eligible for health insurance after 30 days of employment.
+For insurance questions, contact benefits@company.com.
